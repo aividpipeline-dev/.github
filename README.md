@@ -1,0 +1,2 @@
+# .github
+AIVidPipeline organization profile
